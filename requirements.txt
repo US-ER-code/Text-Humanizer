@@ -1,0 +1,7 @@
+streamlit
+openai
+sentence_transformers
+bert_score
+textstat
+transformers
+torch
